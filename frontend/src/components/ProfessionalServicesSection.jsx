@@ -27,7 +27,7 @@ const ProfessionalServicesSection = () => {
     },
     {
       title: 'Lokale spesialister i hvert marked',
-      description: 'Fra inspektører til fotografer og leverandører – alle partnere er nøye vurdert og evaluert for å opprettholde Heimbys standard.',
+      description: 'Fra inspektører til leverandører – alle partnere er nøye vurdert og evaluert for å opprettholde Heimbys standard.',
       image: '/img/a-candid-waist-up.jpg',
     },
     {

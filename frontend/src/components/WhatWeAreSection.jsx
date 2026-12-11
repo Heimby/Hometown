@@ -12,7 +12,7 @@ const WhatWeAreSection = () => {
     {
       id: 'korttidsutleie',
       title: 'Airbnb-utleie',
-      description: 'Vi lager annonsen med profesjonelle bilder, setter prisen løpende etter etterspørsel, svarer gjestene og koordinerer renhold mellom hvert opphold. Du leverer nøklene og ser tallene i eierportalen.'
+      description: 'Vi lager annonsen, setter prisen løpende etter etterspørsel, svarer gjestene og koordinerer renhold mellom hvert opphold. Du leverer nøklene og ser tallene i eierportalen.'
     },
     {
       id: 'langtidsutleie',

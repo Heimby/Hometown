@@ -351,7 +351,7 @@ function homeBody() {
 
 <h2>Tre utleiemodeller</h2>
 <h3>Airbnb-utleie og korttidsutleie</h3>
-<p>Vi håndterer hele prosessen: annonse med profesjonelle bilder, dynamisk prissetting, gjestekommunikasjon og renhold mellom hvert opphold. Vi annonserer på både Airbnb og Booking.com.</p>
+<p>Vi håndterer hele prosessen: annonse, dynamisk prissetting, gjestekommunikasjon og renhold mellom hvert opphold. Vi annonserer på både Airbnb og Booking.com.</p>
 <h3>Langtidsutleie</h3>
 <p>Annonsering, visninger, leietakersjekk, kontrakt, innflytting og løpende oppfølging. Faste månedlige inntekter uten at du bruker tid på det.</p>
 <h3>Hybrid 10-2-modell</h3>
